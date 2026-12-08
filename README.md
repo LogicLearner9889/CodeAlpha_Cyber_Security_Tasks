@@ -53,10 +53,10 @@ flowchart LR
 
 | # | Task Title | Security Layer | Tools & Technologies | Status |
 | :--- | :--- | :--- | :--- | :---: |
-| **01** | [**Basic Network Sniffer**](#-task-01-basic-network-sniffer) | Network / Transport | `Python`, `Scapy`, `Socket` |  Completed |
-| **02** | [**Phishing Awareness Training**](#-task-02-phishing-awareness-training) | Human / Social | `HTML5`, `CSS3`, `JavaScript` |  Completed |
-| **03** | [**Secure Coding Review**](#-task-03-secure-coding-review) | Application Code | `Bandit`, `OWASP Top 10`, `Python` | Completed |
-| **04** | [**Network Intrusion Detection (NIDS)**](#-task-04-network-intrusion-detection-system-nids) | Perimeter Defense | `Suricata`, `Snort`, `Custom Rules` |  Completed |
+| **01** | [**Basic Network Sniffer**](Basic_Network_Sniffer) | Network / Transport | `Python`, `Scapy`, `Socket` |  Completed |
+| **02** | [**Phishing Awareness Training**](Phishing_Awareness_Training) | Human / Social | `HTML5`, `CSS3`, `JavaScript` |  Completed |
+| **03** | [**Secure Coding Review**](Secure_Coding_Review) | Application Code | `Bandit`, `OWASP Top 10`, `Python` | Completed |
+| **04** | [**Network Intrusion Detection (NIDS)**](Network_Intrusion_Detection_System) | Perimeter Defense | `Suricata`, `Snort`, `Custom Rules` |  Completed |
 
 ---
 
